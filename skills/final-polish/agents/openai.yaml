@@ -1,0 +1,6 @@
+interface:
+  display_name: "Final Polish"
+  short_description: "Simplify substantive work and prove the outcome"
+  default_prompt: "Use $final-polish to reassess this work against its intended outcome, simplify within scope, and verify the result."
+policy:
+  allow_implicit_invocation: true

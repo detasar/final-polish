@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title description">
+  <title id="title">Final Polish</title>
+  <desc id="description">Bold lettering on bone paper. A red proofreader's mark crosses out a missing-score dash and restores a zero.</desc>
+  <rect width="1200" height="300" fill="#f4efe4"/>
+  <path d="M40 40H1160M40 260H1160" stroke="#202322" stroke-width="2"/>
+  <g fill="#202322" font-family="Arial, Helvetica, sans-serif" font-weight="800">
+    <text x="52" y="176" font-size="100" letter-spacing="-5">Final Polish</text>
+    <text x="840" y="171" font-size="110">—</text>
+    <text x="1030" y="178" font-size="112">0</text>
+  </g>
+  <g fill="none" stroke="#bd352b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M844 183L946 101M954 153H1007L994 140M1007 153L994 166"/>
+    <path d="M1022 207Q1067 222 1111 204"/>
+  </g>
+</svg>
